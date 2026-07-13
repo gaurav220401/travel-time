@@ -1,0 +1,6 @@
+{
+  "name": "Travel Time",
+  "description": "Premium tour operator and hotel booking website with interactive tour programmes, customized packages, WhatsApp integrations, and secure booking simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
