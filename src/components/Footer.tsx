@@ -19,9 +19,14 @@ export default function Footer({ setActiveTab }: FooterProps) {
               <div className="p-2 bg-emerald-600 rounded-lg text-white">
                 <Compass className="w-5 h-5" />
               </div>
-              <span className="font-sans text-lg font-bold tracking-tight text-white">
-                TRAVEL TIME
-              </span>
+              <div className="flex flex-col">
+                <span className="font-sans text-lg font-bold tracking-tight text-white leading-tight">
+                  TRAVEL TIME
+                </span>
+                <span className="text-[10px] font-mono font-medium tracking-wider text-emerald-500">
+                  HALDAR AI & IT PVT LTD
+                </span>
+              </div>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed">
               Leading tour operator and premium hotel booking experts. Creating custom, hassle-free travel experiences across India’s most spectacular destinations.
@@ -115,7 +120,7 @@ export default function Footer({ setActiveTab }: FooterProps) {
 
         {/* Bottom copyright */}
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500 gap-4">
-          <p>© {currentYear} Travel Time Tour Operations. All rights reserved.</p>
+          <p>© {currentYear} HALDAR AI AND IT PRIVATE LIMITED. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#privacy" className="hover:text-slate-300">Privacy Policy</a>
             <a href="#terms" className="hover:text-slate-300">Terms of Service</a>

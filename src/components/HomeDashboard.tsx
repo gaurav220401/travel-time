@@ -40,7 +40,7 @@ export default function HomeDashboard({
       title: "Tranquil Kerala Backwaters",
     },
     {
-      url: "https://images.unsplash.com/photo-1477584308802-e9cc39fa4e2a?auto=format&fit=crop&w=1920&q=80",
+      url: "https://images.unsplash.com/photo-1524226418821-4038a6f1404c?auto=format&fit=crop&w=1920&q=80",
       title: "Royal Rajasthan Palaces",
     },
     {
@@ -314,7 +314,7 @@ export default function HomeDashboard({
             className="group relative h-80 rounded-3xl overflow-hidden cursor-pointer shadow-xs hover:shadow-xl transition-all duration-300"
           >
             <img 
-              src="https://images.unsplash.com/photo-1477584308802-e9cc39fa4e2a?auto=format&fit=crop&w=800&q=80" 
+              src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80" 
               alt="Rajasthan Forts" 
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               referrerPolicy="no-referrer"

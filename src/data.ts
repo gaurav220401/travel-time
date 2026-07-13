@@ -74,7 +74,7 @@ export const TOURS_DATA: Tour[] = [
     price: 17500,
     rating: 4.9,
     reviewsCount: 210,
-    image: 'https://images.unsplash.com/photo-1477584308802-e9cc39fa4e2a?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80',
     description: 'Experience the regal elegance of India\'s royal state. Gaze in awe at the massive hill forts of Jaipur, witness the deep blue cityscape of Jodhpur, ride camels in the Thar Desert sands, and enjoy romance in lake-studded Udaipur.',
     highlights: [
       'Elephant-themed or Jeep ride up the ramparts of Amber Fort in Jaipur',
